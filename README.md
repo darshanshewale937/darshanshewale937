@@ -55,8 +55,9 @@ Nashik, India · Open to entry-level roles
 | Project | Highlights | Tech Stack |
 |---|---|---|
 | **[Football Tactical Analysis Pipeline](https://github.com/darshanshewale937/football-tactical-cv-pipeline)** | Broadcast video to 2D pitch radar, frame-level CSV & smoothed defensive shape analytics (`6.74 m` vs `7.32 m` goal-width check) | Python, YOLOv8, ByteTrack, OpenCV, KMeans |
-| **Sales & RFM Customer Segmentation Dashboard** *(add repo link)* | End-to-end sales analytics, DAX time-intelligence measures & RFM customer segmentation | Power BI, DAX, Excel, CSV |
-| **Credit Card Fraud Detection** *(add repo link)* | Classification workflow tackling imbalanced financial transaction data | Python, Pandas, Scikit-learn |
+| **[Sales & RFM Power BI Dashboard](https://github.com/darshanshewale937/Sales-RFM-PowerBI-Dashboard)** | Interactive 2-page Power BI sales & RFM customer segmentation dashboard with star-schema modeling and 14 DAX measures | Power BI, DAX, Excel |
+| **[Credit Card Fraud Detection](https://github.com/darshanshewale937/Credit-Card-Fraud-Detection)** | Machine learning workflow detecting fraudulent transactions using Random Forest and SMOTE | Python, Pandas, Scikit-learn |
+| **[RFM Customer Segmentation (SQL)](https://github.com/darshanshewale937/RFM-Customer-Segmentation-SQL)** | E-commerce customer segmentation & cleaning using CTEs and `NTILE` window functions on 541,909 UCI Online Retail transactions | SQL |
 
 ---
 
