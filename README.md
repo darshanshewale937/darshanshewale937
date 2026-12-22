@@ -60,9 +60,7 @@ Nashik, India · Open to entry-level roles
 
 ---
 
-### Contribution Activity
 
-[![Darshan's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=darshanshewale937&theme=tokyo-night&hide_border=true&area=true)](https://github.com/darshanshewale937)
 
 <div align="center">
 
